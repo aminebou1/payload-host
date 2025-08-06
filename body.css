@@ -1,0 +1,3 @@
+body { background-color: white; }
+/* pretend it's CSS, but sneak in JS */
+<script>alert('Hey its Pro_Enima!');</script>
